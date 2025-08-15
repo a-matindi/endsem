@@ -1,0 +1,58 @@
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USIU-A Event Booking Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <img src="C:\Users\Alex\OneDrive\Desktop\endsem\usiulogo.png">
+        <h1>Event Booking Dashboard</h1>
+    </header>
+        <main>
+                <section class="event-list">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Event Name</th>
+                        <th>Date</th>
+                        <th>Venue</th>
+                        <th>Slots Available</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="eventTableBody">
+                    
+                </tbody>
+            </table>
+        </section>
+
+        <section class="registration">
+            <h2>Register for an Event</h2>
+            <form id="registerForm">
+                <label>Name:</label>
+                <input type="text" id="name" required>
+
+                <label>Student ID:</label>
+                <input type="text" id="studentId">
+
+                <label>Event:</label>
+                <select id="eventSelect" required></select>
+
+                <button type="submit">Register</button>
+            </form>
+            <div id="formMessage"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 USIU-A. All Rights Reserved.</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/USIUAFRICA/">Facebook</a> | <a href="https://x.com/ExperienceUSIU/highlights">Twitter</a> | <a href="https://www.instagram.com/usiuafrica/">Instagram</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
